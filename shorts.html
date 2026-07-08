@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorts — StreamVerse</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shorts-body">
+    
+    <!-- Shorts Player -->
+    <div class="shorts-player" id="shortsPlayer">
+        <!-- Short 1 -->
+        <div class="short-slide short-slide--active" data-short="0">
+            <div class="short-slide__bg">
+                <img src="https://picsum.photos/400/711?random=100" alt="Short" class="short-slide__image">
+                <div class="short-slide__overlay"></div>
+            </div>
+            <div class="short-slide__content">
+                <div class="short-slide__info">
+                    <div class="short-slide__channel">
+                        <img src="https://i.pravatar.cc/48?img=11" alt="Channel">
+                        <span>@techmaster</span>
+                        <button class="btn btn-shorts-sub">Подписаться</button>
+                    </div>
+                    <h3 class="short-slide__title">CSS трюк, который сэкономит часы работы 🔥</h3>
+                    <p class="short-slide__music">
+                        <i class="bi bi-music-note-beamed"></i> Оригинальный звук — Tech Master
+                    </p>
+                </div>
+                <div class="short-slide__actions">
+                    <button class="short-action" data-action="like">
+                        <i class="bi bi-heart"></i>
+                        <span>124K</span>
+                    </button>
+                    <button class="short-action" data-action="dislike">
+                        <i class="bi bi-hand-thumbs-down"></i>
+                        <span>Нет</span>
+                    </button>
+                    <button class="short-action" data-action="comment">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>1.2K</span>
+                    </button>
+                    <button class="short-action" data-action="share">
+                        <i class="bi bi-share-fill"></i>
+                        <span>Поделиться</span>
+                    </button>
+                    <button class="short-action" data-action="save">
+                        <i class="bi bi-bookmark-plus"></i>
+                        <span>Сохранить</span>
+                    </button>
+                </div>
+            </div>
+            <div class="short-slide__progress">
+                <div class="short-progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Short 2 -->
+        <div class="short-slide" data-short="1">
+            <div class="short-slide__bg">
+                <img src="https://picsum.photos/400/711?random=101" alt="Short" class="short-slide__image">
+                <div class="short-slide__overlay"></div>
+            </div>
+            <div class="short-slide__content">
+                <div class="short-slide__info">
+                    <div class="short-slide__channel">
+                        <img src="https://i.pravatar.cc/48?img=12" alt="Channel">
+                        <span>@creativeflow</span>
+                        <button class="btn btn-shorts-sub">Подписаться</button>
+                    </div>
+                    <h3 class="short-slide__title">Утренняя рутина дизайнера за 60 секунд ✨</h3>
+                    <p class="short-slide__music">
+                        <i class="bi bi-music-note-beamed"></i> Lofi Hip Hop — Chill Beats
+                    </p>
+                </div>
+                <div class="short-slide__actions">
+                    <button class="short-action" data-action="like">
+                        <i class="bi bi-heart"></i>
+                        <span>89K</span>
+                    </button>
+                    <button class="short-action" data-action="dislike">
+                        <i class="bi bi-hand-thumbs-down"></i>
+                    </button>
+                    <button class="short-action" data-action="comment">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>560</span>
+                    </button>
+                    <button class="short-action" data-action="share">
+                        <i class="bi bi-share-fill"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="short-slide__progress">
+                <div class="short-progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Short 3 -->
+        <div class="short-slide" data-short="2">
+            <div class="short-slide__bg">
+                <img src="https://picsum.photos/400/711?random=102" alt="Short" class="short-slide__image">
+                <div class="short-slide__overlay"></div>
+            </div>
+            <div class="short-slide__content">
+                <div class="short-slide__info">
+                    <div class="short-slide__channel">
+                        <img src="https://i.pravatar.cc/48?img=13" alt="Channel">
+                        <span>@musiclab</span>
+                        <button class="btn btn-shorts-sub">Подписаться</button>
+                    </div>
+                    <h3 class="short-slide__title">Создаю бит с нуля за 60 секунд 🎵</h3>
+                    <p class="short-slide__music">
+                        <i class="bi bi-music-note-beamed"></i> Оригинальный звук — Music Lab
+                    </p>
+                </div>
+                <div class="short-slide__actions">
+                    <button class="short-action" data-action="like">
+                        <i class="bi bi-heart"></i>
+                        <span>256K</span>
+                    </button>
+                    <button class="short-action" data-action="dislike">
+                        <i class="bi bi-hand-thumbs-down"></i>
+                    </button>
+                    <button class="short-action" data-action="comment">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>2.1K</span>
+                    </button>
+                    <button class="short-action" data-action="share">
+                        <i class="bi bi-share-fill"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="short-slide__progress">
+                <div class="short-progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Short 4 -->
+        <div class="short-slide" data-short="3">
+            <div class="short-slide__bg">
+                <img src="https://picsum.photos/400/711?random=103" alt="Short" class="short-slide__image">
+                <div class="short-slide__overlay"></div>
+            </div>
+            <div class="short-slide__content">
+                <div class="short-slide__info">
+                    <div class="short-slide__channel">
+                        <img src="https://i.pravatar.cc/48?img=14" alt="Channel">
+                        <span>@gamezone</span>
+                        <button class="btn btn-shorts-sub">Подписаться</button>
+                    </div>
+                    <h3 class="short-slide__title">Эпичный момент из новой игры 🔥</h3>
+                    <p class="short-slide__music">
+                        <i class="bi bi-music-note-beamed"></i> Epic Gaming Soundtrack
+                    </p>
+                </div>
+                <div class="short-slide__actions">
+                    <button class="short-action" data-action="like">
+                        <i class="bi bi-heart"></i>
+                        <span>512K</span>
+                    </button>
+                    <button class="short-action" data-action="dislike">
+                        <i class="bi bi-hand-thumbs-down"></i>
+                    </button>
+                    <button class="short-action" data-action="comment">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>5.4K</span>
+                    </button>
+                    <button class="short-action" data-action="share">
+                        <i class="bi bi-share-fill"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="short-slide__progress">
+                <div class="short-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="shorts-nav shorts-nav--up" id="shortsNavUp" title="Предыдущий">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+    <button class="shorts-nav shorts-nav--down" id="shortsNavDown" title="Следующий">
+        <i class="bi bi-chevron-down"></i>
+    </button>
+
+    <!-- Back Button -->
+    <a href="index.html" class="shorts-back">
+        <i class="bi bi-arrow-left"></i>
+    </a>
+
+    <!-- Shorts Counter -->
+    <div class="shorts-counter" id="shortsCounter">1 / 4</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

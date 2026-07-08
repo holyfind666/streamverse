@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смотреть видео — StreamVerse</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Top Navbar (same as index) -->
+    <nav class="top-nav">
+        <div class="top-nav__container">
+            <div class="top-nav__left">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="bi bi-list"></i>
+                </button>
+                <a href="index.html" class="top-nav__logo">
+                    <div class="logo-icon"><i class="bi bi-play-circle-fill"></i></div>
+                    <span class="logo-text">Stream<span class="logo-accent">Verse</span></span>
+                </a>
+            </div>
+            <div class="top-nav__search">
+                <div class="search-wrapper">
+                    <input type="text" class="search-input" placeholder="Поиск видео...">
+                    <button class="search-btn"><i class="bi bi-search"></i></button>
+                </div>
+            </div>
+            <div class="top-nav__right">
+                <button class="icon-btn"><i class="bi bi-bell-fill"></i></button>
+                <div class="user-avatar"><img src="https://i.pravatar.cc/40?img=68" alt="User"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Watch Page Content -->
+    <main class="watch-page">
+        <div class="watch-container">
+            <!-- Video Player -->
+            <div class="watch-primary">
+                <div class="video-player">
+                    <div class="video-player__placeholder">
+                        <div class="play-btn-large">
+                            <i class="bi bi-play-fill"></i>
+                        </div>
+                        <img src="https://picsum.photos/1280/720?random=1" alt="Video" class="video-player__img">
+                    </div>
+                </div>
+
+                <!-- Video Info -->
+                <div class="video-info">
+                    <h1 class="video-info__title">Топ-10 JavaScript фреймворков для изучения в 2026 году</h1>
+                    
+                    <div class="video-info__actions">
+                        <div class="video-info__channel">
+                            <img src="https://i.pravatar.cc/48?img=11" alt="Channel">
+                            <div>
+                                <a href="channel.html" class="channel-name">Tech Master</a>
+                                <span class="subscriber-count">1.2M подписчиков</span>
+                            </div>
+                            <button class="btn btn-subscribe">Подписаться</button>
+                        </div>
+                        
+                        <div class="video-info__btns">
+                            <button class="action-btn">
+                                <i class="bi bi-hand-thumbs-up"></i>
+                                <span>125K</span>
+                            </button>
+                            <button class="action-btn">
+                                <i class="bi bi-hand-thumbs-down"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="bi bi-share-fill"></i>
+                                <span>Поделиться</span>
+                            </button>
+                            <button class="action-btn">
+                                <i class="bi bi-bookmark-plus"></i>
+                                <span>Сохранить</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="video-description">
+                        <div class="video-description__stats">
+                            <span>850,234 просмотра</span>
+                            <span>•</span>
+                            <span>Опубликовано 2 недели назад</span>
+                        </div>
+                        <p>
+                            В этом видео я расскажу о самых популярных JavaScript фреймворках, 
+                            которые стоит изучить в 2026 году. Разберем плюсы и минусы каждого, 
+                            посмотрим на реальные примеры использования и сравним производительность.
+                        </p>
+                        <p class="hashtags">#javascript #frameworks #webdev #programming</p>
+                    </div>
+
+                    <!-- Comments -->
+                    <div class="comments-section">
+                        <h3 class="comments-heading">
+                            <i class="bi bi-chat-square-text-fill"></i> 
+                            1,234 комментария
+                        </h3>
+                        
+                        <div class="comment-form">
+                            <img src="https://i.pravatar.cc/40?img=68" alt="You">
+                            <input type="text" class="comment-input" placeholder="Оставьте комментарий...">
+                        </div>
+
+                        <div class="comment">
+                            <img src="https://i.pravatar.cc/40?img=20" alt="User" class="comment__avatar">
+                            <div class="comment__body">
+                                <div class="comment__header">
+                                    <strong>Анна Петрова</strong>
+                                    <span>3 дня назад</span>
+                                </div>
+                                <p>Отличный обзор! Начал учить React после этого видео, очень помогло!</p>
+                                <div class="comment__actions">
+                                    <button><i class="bi bi-hand-thumbs-up"></i> 245</button>
+                                    <button><i class="bi bi-hand-thumbs-down"></i></button>
+                                    <button>Ответить</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comment">
+                            <img src="https://i.pravatar.cc/40?img=21" alt="User" class="comment__avatar">
+                            <div class="comment__body">
+                                <div class="comment__header">
+                                    <strong>Максим Иванов</strong>
+                                    <span>5 дней назад</span>
+                                </div>
+                                <p>А что насчет Vue.js? Мне кажется, его недооценивают!</p>
+                                <div class="comment__actions">
+                                    <button><i class="bi bi-hand-thumbs-up"></i> 89</button>
+                                    <button><i class="bi bi-hand-thumbs-down"></i></button>
+                                    <button>Ответить</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar Recommendations -->
+            <aside class="watch-sidebar">
+                <div class="recommendations">
+                    <div class="recommendation-card">
+                        <a href="#" class="recommendation-card__thumb">
+                            <img src="https://picsum.photos/168/94?random=30" alt="Video">
+                            <span class="video-duration">18:22</span>
+                        </a>
+                        <div class="recommendation-card__info">
+                            <a href="#" class="recommendation-card__title">React vs Vue vs Angular — что выбрать новичку?</a>
+                            <span class="recommendation-card__channel">Frontend Masters</span>
+                            <span class="recommendation-card__stats">420K просмотров</span>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card">
+                        <a href="#" class="recommendation-card__thumb">
+                            <img src="https://picsum.photos/168/94?random=31" alt="Video">
+                            <span class="video-duration">12:45</span>
+                        </a>
+                        <div class="recommendation-card__info">
+                            <a href="#" class="recommendation-card__title">Создаем Full-Stack приложение за час</a>
+                            <span class="recommendation-card__channel">Code with Me</span>
+                            <span class="recommendation-card__stats">280K просмотров</span>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-card">
+                        <a href="#" class="recommendation-card__thumb">
+                            <img src="https://picsum.photos/168/94?random=32" alt="Video">
+                            <span class="video-duration">25:10</span>
+                        </a>
+                        <div class="recommendation-card__info">
+                            <a href="#" class="recommendation-card__title">TypeScript для профессионалов — продвинутые типы</a>
+                            <span class="recommendation-card__channel">Dev Education</span>
+                            <span class="recommendation-card__stats">650K просмотров</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

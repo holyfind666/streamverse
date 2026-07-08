@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль — StreamVerse</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Top Navbar -->
+    <nav class="top-nav">
+        <div class="top-nav__container">
+            <div class="top-nav__left">
+                <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+                    <i class="bi bi-list"></i>
+                </button>
+                <a href="index.html" class="top-nav__logo">
+                    <div class="logo-icon"><i class="bi bi-play-circle-fill"></i></div>
+                    <span class="logo-text">Stream<span class="logo-accent">Verse</span></span>
+                </a>
+            </div>
+            <div class="top-nav__search">
+                <div class="search-wrapper">
+                    <input type="text" class="search-input" placeholder="Поиск видео...">
+                    <button class="search-btn"><i class="bi bi-search"></i></button>
+                </div>
+            </div>
+            <div class="top-nav__right">
+                <a href="shorts.html" class="icon-btn" title="Shorts">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                </a>
+                <button class="icon-btn" id="notificationsBtn" title="Уведомления">
+                    <i class="bi bi-bell-fill"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <a href="profile.html" class="user-avatar" title="Профиль">
+                    <img src="https://i.pravatar.cc/40?img=68" alt="User">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Page -->
+    <main class="profile-page">
+        <!-- Banner -->
+        <div class="profile-banner">
+            <img src="https://picsum.photos/1600/300?random=100" alt="Banner">
+            <button class="profile-banner__edit" title="Изменить баннер">
+                <i class="bi bi-camera-fill"></i>
+            </button>
+        </div>
+
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <div class="profile-header__container">
+                <div class="profile-header__top">
+                    <div class="profile-avatar-wrapper">
+                        <img src="https://i.pravatar.cc/120?img=68" alt="Avatar" class="profile-avatar">
+                        <button class="profile-avatar__edit" title="Изменить фото">
+                            <i class="bi bi-camera-fill"></i>
+                        </button>
+                    </div>
+                    <div class="profile-header__actions">
+                        <button class="btn btn-edit-profile" id="editProfileBtn">
+                            <i class="bi bi-pencil-fill me-2"></i>Редактировать профиль
+                        </button>
+                        <button class="icon-btn icon-btn--bordered" title="Поделиться">
+                            <i class="bi bi-share-fill"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="profile-header__info">
+                    <h1 class="profile-name">Александр Кодов</h1>
+                    <p class="profile-handle">@alexkodov • 15.2K подписчиков • 42 видео</p>
+                    <p class="profile-bio">
+                        Full-stack разработчик. Делюсь опытом в веб-разработке, 
+                        создаю туториалы по JavaScript и React. 
+                        Открыт к сотрудничеству! 🚀
+                    </p>
+                    <div class="profile-links">
+                        <a href="#" class="profile-link"><i class="bi bi-globe2"></i> alexkodov.dev</a>
+                        <a href="#" class="profile-link"><i class="bi bi-github"></i> github.com/alexkodov</a>
+                        <a href="#" class="profile-link"><i class="bi bi-telegram"></i> t.me/alexkodov</a>
+                        <a href="#" class="profile-link"><i class="bi bi-instagram"></i> @alexkodov</a>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="profile-stat">
+                            <strong>15.2K</strong>
+                            <span>подписчиков</span>
+                        </div>
+                        <div class="profile-stat">
+                            <strong>1.8M</strong>
+                            <span>просмотров</span>
+                        </div>
+                        <div class="profile-stat">
+                            <strong>42</strong>
+                            <span>видео</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Tabs -->
+        <div class="channel-tabs">
+            <div class="channel-tabs__container">
+                <button class="channel-tab channel-tab--active" data-tab="videos">Видео</button>
+                <button class="channel-tab" data-tab="shorts">Shorts</button>
+                <button class="channel-tab" data-tab="playlists">Плейлисты</button>
+                <button class="channel-tab" data-tab="liked">Понравившиеся</button>
+                <button class="channel-tab" data-tab="about">О канале</button>
+            </div>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="profile-content">
+            <!-- Videos Tab -->
+            <div class="tab-panel tab-panel--active" id="tab-videos">
+                <div class="profile-videos-grid">
+                    <div class="video-card video-card--channel">
+                        <a href="watch.html" class="video-card__thumbnail">
+                            <img src="https://picsum.photos/400/225?random=61" alt="Video" loading="lazy">
+                            <span class="video-duration">18:22</span>
+                            <div class="video-hover-play"><i class="bi bi-play-fill"></i></div>
+                        </a>
+                        <div class="video-card__info">
+                            <div class="video-card__meta">
+                                <a href="watch.html" class="video-card__title">Создаем свой YouTube клон за выходные</a>
+                                <span class="video-card__stats">125K просмотров • 3 дня назад</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-card video-card--channel">
+                        <a href="watch.html" class="video-card__thumbnail">
+                            <img src="https://picsum.photos/400/225?random=62" alt="Video" loading="lazy">
+                            <span class="video-duration">25:40</span>
+                            <div class="video-hover-play"><i class="bi bi-play-fill"></i></div>
+                        </a>
+                        <div class="video-card__info">
+                            <div class="video-card__meta">
+                                <a href="watch.html" class="video-card__title">React 19 — все новые фичи и хуки</a>
+                                <span class="video-card__stats">89K просмотров • 1 неделя назад</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-card video-card--channel">
+                        <a href="watch.html" class="video-card__thumbnail">
+                            <img src="https://picsum.photos/400/225?random=63" alt="Video" loading="lazy">
+                            <span class="video-duration">32:15</span>
+                            <div class="video-hover-play"><i class="bi bi-play-fill"></i></div>
+                        </a>
+                        <div class="video-card__info">
+                            <div class="video-card__meta">
+                                <a href="watch.html" class="video-card__title">Деплой Full-Stack приложения на VPS</a>
+                                <span class="video-card__stats">210K просмотров • 2 недели назад</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-card video-card--channel">
+                        <a href="watch.html" class="video-card__thumbnail">
+                            <img src="https://picsum.photos/400/225?random=64" alt="Video" loading="lazy">
+                            <span class="video-duration">14:50</span>
+                            <div class="video-hover-play"><i class="bi bi-play-fill"></i></div>
+                        </a>
+                        <div class="video-card__info">
+                            <div class="video-card__meta">
+                                <a href="watch.html" class="video-card__title">CSS анимации, которые удивят ваших пользователей</a>
+                                <span class="video-card__stats">340K просмотров • 1 месяц назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shorts Tab (hidden) -->
+            <div class="tab-panel" id="tab-shorts">
+                <div class="profile-shorts-grid">
+                    <a href="shorts.html" class="short-card">
+                        <img src="https://picsum.photos/225/400?random=70" alt="Short" loading="lazy">
+                        <div class="short-card__overlay">
+                            <h5>Трюк с CSS #shorts</h5>
+                            <span>45K просмотров</span>
+                        </div>
+                    </a>
+                    <a href="shorts.html" class="short-card">
+                        <img src="https://picsum.photos/225/400?random=71" alt="Short" loading="lazy">
+                        <div class="short-card__overlay">
+                            <h5>JavaScript за 60 сек</h5>
+                            <span>120K просмотров</span>
+                        </div>
+                    </a>
+                    <a href="shorts.html" class="short-card">
+                        <img src="https://picsum.photos/225/400?random=72" alt="Short" loading="lazy">
+                        <div class="short-card__overlay">
+                            <h5>Баг или фича? 🤔</h5>
+                            <span>89K просмотров</span>
+                        </div>
+                    </a>
+                    <a href="shorts.html" class="short-card">
+                        <img src="https://picsum.photos/225/400?random=73" alt="Short" loading="lazy">
+                        <div class="short-card__overlay">
+                            <h5>Мой setup 2026</h5>
+                            <span>230K просмотров</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Playlists Tab (hidden) -->
+            <div class="tab-panel" id="tab-playlists">
+                <div class="profile-playlists-grid">
+                    <div class="playlist-card">
+                        <div class="playlist-card__thumb">
+                            <img src="https://picsum.photos/400/225?random=80" alt="Playlist" loading="lazy">
+                            <div class="playlist-card__count">12 видео</div>
+                        </div>
+                        <h5>JavaScript для начинающих</h5>
+                        <p>Полный курс с нуля</p>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-card__thumb">
+                            <img src="https://picsum.photos/400/225?random=81" alt="Playlist" loading="lazy">
+                            <div class="playlist-card__count">8 видео</div>
+                        </div>
+                        <h5>React Masterclass</h5>
+                        <p>От основ до профи</p>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-card__thumb">
+                            <img src="https://picsum.photos/400/225?random=82" alt="Playlist" loading="lazy">
+                            <div class="playlist-card__count">5 видео</div>
+                        </div>
+                        <h5>Деплой и DevOps</h5>
+                        <p>Docker, VPS, CI/CD</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Liked Tab (hidden) -->
+            <div class="tab-panel" id="tab-liked">
+                <div class="profile-videos-grid">
+                    <div class="video-card video-card--channel">
+                        <a href="watch.html" class="video-card__thumbnail">
+                            <img src="https://picsum.photos/400/225?random=90" alt="Video" loading="lazy">
+                            <span class="video-duration">22:10</span>
+                        </a>
+                        <div class="video-card__info">
+                            <div class="video-card__meta">
+                                <a href="watch.html" class="video-card__title">TypeScript Продвинутый — Дженерики и Utility Types</a>
+                                <a href="channel.html" class="video-card__channel">Dev Education</a>
+                                <span class="video-card__stats">❤ 45K • 2 месяца назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Tab (hidden) -->
+            <div class="tab-panel" id="tab-about">
+                <div class="about-section">
+                    <div class="about-section__block">
+                        <h4>Описание</h4>
+                        <p>Full-stack разработчик с 5-летним опытом. Создаю образовательный контент по веб-разработке.</p>
+                    </div>
+                    <div class="about-section__block">
+                        <h4>Статистика</h4>
+                        <p>📅 На платформе с: Январь 2024</p>
+                        <p>👀 Общее количество просмотров: 1,842,500</p>
+                        <p>📹 Всего видео: 42</p>
+                    </div>
+                    <div class="about-section__block">
+                        <h4>Контакты для сотрудничества</h4>
+                        <p>📧 collab@alexkodov.dev</p>
+                        <p>💬 Telegram: @alexkodov</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal fade" id="editProfileModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border-secondary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Редактировать профиль</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editProfileForm">
+                        <div class="mb-3">
+                            <label class="form-label">Имя</label>
+                            <input type="text" class="form-control bg-dark text-white border-secondary" value="Александр Кодов">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Handle</label>
+                            <input type="text" class="form-control bg-dark text-white border-secondary" value="@alexkodov">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Описание</label>
+                            <textarea class="form-control bg-dark text-white border-secondary" rows="3">Full-stack разработчик. Делюсь опытом в веб-разработке.</textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Сохранить изменения</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
